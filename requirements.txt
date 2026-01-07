@@ -1,0 +1,4 @@
+python-telegram-bot[socks]
+google-generativeai
+python-dotenv
+Pillow
